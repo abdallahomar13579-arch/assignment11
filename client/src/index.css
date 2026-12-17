@@ -1,0 +1,12 @@
+body { font-family: system-ui, sans-serif; max-width: 960px; margin: 0 auto; padding: 1rem; color: #222; }
+header.top { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; margin-bottom: 1rem; }
+section { margin: 1rem 0; padding: 0.75rem; border: 1px solid #ddd; border-radius: 6px; }
+form.grid { display: grid; gap: 0.5rem; max-width: 420px; }
+label { display: grid; gap: 0.2rem; font-size: 0.9rem; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.error { color: #a00; background: #fee; padding: 0.5rem; border-radius: 4px; }
+.notice { color: #036; background: #eef; padding: 0.5rem; border-radius: 4px; }
+ul.plain { list-style: none; padding: 0; }
+ul.plain li { padding: 0.5rem 0; border-bottom: 1px solid #eee; }
+.tag { background: #eee; border-radius: 4px; padding: 0 0.4rem; margin-right: 0.25rem; font-size: 0.8rem; }
+.row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
